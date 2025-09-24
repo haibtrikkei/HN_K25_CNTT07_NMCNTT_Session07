@@ -1,0 +1,37 @@
+Tổ chức bộ nhớ của máy tính như thế nào là tốt?
+
+Chia tối thiểu thành 2 ổ cứng (C, D)
+* Dung lượng <256 GB: Chia 2 ổ
+	Ổ C từ 120 -> 130GB, còn lại ổ D
+
+* Dung lượng từ 512 GB trở lên
+	- Nên chia thành 3 ổ
+	- Ổ C nên để từ 150 -> 180 GB
+	- Còn lại chia đều cho các ổ.
+
+* Phím tắt của windows:
+1. CTRL + S : 
+	Save file
+2. Home, End: 
+	Chạy về đầu, cuối dòng
+3. CTRL + SHIFT + Phím mũi tên sang phải|trái:
+	Đánh dấu các từ (thay vì đánh dấu 1 kí tự)
+4. CTRL + Space: 
+	Gợi ý code
+5. ALT + TAB: 
+	Mở các cửa sổ làm việc khác nhau
+6. CTRL + TAB:
+	Mở các tab của 1 ứng dụng
+7. Một số phím phổ biến khác:
+	+ Phím windows + R : Mở cửa sổ run của window
+		-> Gõ phần mềm cần chạy vào cửa sổ này
+	+ Phím windows + E: Mở cửa sổ Explorer, quản lý ổ đĩa của máy tính
+	+ Phím wwindows + D: Ẩn hết các màn hình đang làm việc xuống thanh taskbar
+
+* TỔ CHỨC LƯU TRỮ THƯ MỤC TRONG MÁY TÍNH:
+1. Các dữ liệu học tập, công việc được lưu ngoài ổ đĩa C
+2. Tránh lưu trữ bằng các tên có dấu
+3. Lưu trữ theo phân loại các nội dung để dễ tìm kiếm sau này.
+
+
+
